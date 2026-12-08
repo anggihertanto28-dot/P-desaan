@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Desa Asri - Keindahan Pedesaan</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <h2>🌾 Desa Asri</h2>
+  <ul>
+    <li><a href="#beranda">Beranda</a></li>
+    <li><a href="#tentang">Tentang</a></li>
+    <li><a href="#galeri">Galeri</a></li>
+    <li><a href="#potensi">Potensi</a></li>
+    <li><a href="#kontak">Kontak</a></li>
+  </ul>
+</nav>
+
+<section id="beranda">
+  <h1>Selamat Datang di Desa Asri</h1>
+  <p>Hamparan sawah hijau, udara sejuk, dan keramahan warga menanti Anda.</p>
+  <a href="#galeri" class="btn">Lihat Keindahan Desa</a>
+</section>
+
+<section id="tentang">
+  <h2 class="judul">Tentang Desa</h2>
+  <div class="kotak">
+    <p>Desa Asri terletak di kaki pegunungan dengan pemandangan sawah berundak, sungai jernih,
+    dan kabut pagi yang menyejukkan. Sebagian besar warga bermata pencaharian sebagai petani
+    dan pekebun, serta masih menjaga budaya gotong royong dan kearifan lokal.</p>
+  </div>
+</section>
+
+<section id="galeri">
+  <h2 class="judul">Galeri Desa</h2>
+  <div class="galeri">
+    <div class="kartu">
+      <img src="73115.jpg" alt="Rumah panggung dan kebun sayur">
+      <div><h3>Rumah &amp; Kebun Sayur</h3><p>Rumah panggung dikelilingi kebun sayur yang subur.</p></div>
+    </div>
+    <div class="kartu">
+      <img src="73116.jpg" alt="Rumah tepi sungai">
+      <div><h3>Sungai &amp; Kabut Pagi</h3><p>Suasana pagi yang tenang di tepi sungai desa.</p></div>
+    </div>
+    <div class="kartu">
+      <img src="73117.jpg" alt="Irigasi sawah saat matahari terbit">
+      <div><h3>Irigasi Sawah</h3><p>Aliran irigasi yang menghidupi sawah sepanjang tahun.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="potensi">
+  <h2 class="judul">Potensi Desa</h2>
+  <div class="potensi">
+    <div class="item"><span>🌾</span><h3>Pertanian</h3><p>Padi dan palawija berkualitas.</p></div>
+    <div class="item"><span>🥬</span><h3>Perkebunan</h3><p>Sayur organik segar.</p></div>
+    <div class="item"><span>🏞️</span><h3>Wisata Alam</h3><p>Pemandangan sawah dan gunung.</p></div>
+    <div class="item"><span>🤝</span><h3>Budaya</h3><p>Gotong royong dan tradisi lokal.</p></div>
+  </div>
+</section>
+
+<section id="kontak">
+  <h2 class="judul">Hubungi Kami</h2>
+  <form onsubmit="event.preventDefault(); alert('Terima kasih, pesan Anda terkirim!'); this.reset();">
+    <input type="text" placeholder="Nama" required>
+    <input type="email" placeholder="Email" required>
+    <textarea rows="4" placeholder="Pesan" required></textarea>
+    <button type="submit">Kirim Pesan</button>
+  </form>
+</section>
+
+<footer>&copy; 2026 Desa Asri - Tugas Akhir Website Pedesaan</footer>
+
+</body>
+</html>
